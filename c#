@@ -1,0 +1,25 @@
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Podaj imie: ");
+        string name = Console.ReadLine();
+
+        Console.Write("Podaj wiek: ");
+        int age = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("\nWitaj " + name + "!");
+
+        if (age >= 18)
+        {
+            Console.WriteLine("Jestes pelnoletni!");
+        }
+        else
+        {
+            Console.WriteLine("Nie jestes jeszcze pelnoletni.");
+        }
+    }
+}
